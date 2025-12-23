@@ -1,3 +1,10 @@
-Welcome to the Calibre-News-Delivery wiki!
+Welcome to Calibre-News-Delivery!
 
-<img width="2816" height="1536" alt="Gemini_Generated_Image_1s68x71s68x71s68" src="https://github.com/user-attachments/assets/edb7321d-c0f6-4873-8164-f913d9772d4a" />
+Calibre-News-Delivery is a serverless automation tool designed to fetch, convert, and deliver daily high-quality news digests (The Economist, FT, etc.) directly to your e-reader via Dropbox.
+
+It runs entirely on GitHub Actions (no home server required) and syncs with Android/iOS devices using the Dropbox API.
+
+📊 System Architecture
+
+
+<img width="2816" height="1536" alt="Gemini_Generated_Image_889o4q889o4q889o" src="https://github.com/user-attachments/assets/507a9992-3d84-4606-8abd-701fe3f39177" />
