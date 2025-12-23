@@ -6,5 +6,4 @@ It runs entirely on GitHub Actions (no home server required) and syncs with Andr
 
 📊 System Architecture
 
-
-<img width="2816" height="1536" alt="Gemini_Generated_Image_889o4q889o4q889o" src="https://github.com/user-attachments/assets/507a9992-3d84-4606-8abd-701fe3f39177" />
+![Screenshot 2025-12-23 073410](https://github.com/user-attachments/assets/41d34597-56f0-4960-9b3e-b12d4c5281da)
